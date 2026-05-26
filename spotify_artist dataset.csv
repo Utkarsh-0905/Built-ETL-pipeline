@@ -1,1 +1,9 @@
+Developed an end-to-end ETL pipeline on AWS to process and transform raw Spotify datasets into clean, analytics-ready data. Raw data was stored in Amazon S3 and transformed using AWS Glue with PySpark. Implemented data cleaning techniques such as removing null values, handling duplicates, standardizing column formats, and performing schema validation. The transformed data was stored in Parquet format in a processed S3 layer for optimized querying and reporting. Integrated AWS Glue Crawlers and Athena for metadata management and SQL-based analysis.
 
+Technologies Used
+AWS S3
+AWS Glue
+PySpark
+AWS Athena
+Python
+SQL
