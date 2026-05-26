@@ -1,1 +1,11 @@
-
+Raw Dataset
+   ↓
+AWS S3 (Raw Layer)
+   ↓
+AWS Glue / PySpark Transformation
+   ↓
+Clean Dataset
+   ↓
+AWS S3 (Processed Layer)
+   ↓
+Athena / Redshift / Power BI
